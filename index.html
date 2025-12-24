@@ -1,0 +1,179 @@
+christmas-site/
+│
+├── index.html      (Home)
+├── wishes.html     (Wishes)
+├── gallery.html    (Gallery)
+├── style.css       (Common CSS)
+└── script.js       (Optional animation)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🎄 Christmas</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="wishes.html">Wishes</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Merry Christmas 🎅</h1>
+  <p>May your days be merry and bright</p>
+  <button onclick="alert('🎄 Merry Christmas!')">Celebrate</button>
+</section>
+
+<footer>
+  <p>© 2025 Christmas Website</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Christmas Wishes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🎄 Christmas</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="wishes.html">Wishes</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<section class="content">
+  <h1>Warm Christmas Wishes 🎁</h1>
+
+  <div class="card">✨ May peace and joy be with you this Christmas.</div>
+  <div class="card">🎅 Wishing you love, laughter & happiness.</div>
+  <div class="card">🎄 May your home be filled with warmth.</div>
+
+</section>
+
+<footer>
+  <p>Spread Love & Joy ❤️</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Christmas Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🎄 Christmas</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="wishes.html">Wishes</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+</nav>
+
+<section class="gallery">
+  <h1>Christmas Gallery 🎄</h1>
+  <div class="images">
+    <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf" />
+    <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543" />
+    <img src="https://images.unsplash.com/photo-1545608444-f045a6db6133" />
+  </div>
+</section>
+
+<footer>
+  <p>Enjoy the festive vibes ✨</p>
+</footer>
+
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: rgba(0,0,0,0.4);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background: crimson;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.content {
+  padding: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  margin: 15px auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+}
+
+.gallery .images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.gallery img {
+  width: 250px;
+  border-radius: 15px;
+}
+
+footer {
+  padding: 15px;
+  background: rgba(0,0,0,0.4);
+}
